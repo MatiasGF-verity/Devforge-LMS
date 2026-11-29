@@ -112,7 +112,7 @@ La validación de cliente mejora la experiencia de uso, pero el README deja cons
 ## PRACTICA 4.2
 
 He cambiado lo necesario para que esté todo en el github.
-* [Registro de uso de IA](docs/registro-ia.md)
+* [Registro de uso de IA](ia/registro-ia.md)
 
 # https://matiasgf-verity.github.io/Devforge-LMS/
 
