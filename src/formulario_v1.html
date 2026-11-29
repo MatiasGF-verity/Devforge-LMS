@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borrador de formulario — DevForge</title>
+</head>
+<body>
+    <h1>Borrador de formulario</h1>
+    <form action="#" method="post">
+        <label for="email">Correo electrónico</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="telefono">Teléfono</label>
+        <input id="telefono" name="telefono" type="tel" pattern="\+34 [0-9]{3} [0-9]{3} [0-9]{3}">
+
+        <label for="nacimiento">Fecha de nacimiento</label>
+        <input id="nacimiento" name="nacimiento" type="date" required>
+
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

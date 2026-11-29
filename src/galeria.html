@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería adaptable — DevForge</title>
+    <meta name="description" content="Galería de imágenes adaptables y con texto alternativo.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+    <header>
+        <div class="logo">DevForge</div>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="galeria.html" aria-current="page">Galería</a></li>
+                <li><a href="detalle-python.html">Curso Python</a></li>
+                <li><a href="formulario.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main-content">
+        <section>
+            <h1>Galería adaptable de Python</h1>
+            <p>El navegador selecciona una de las tres resoluciones disponibles según el ancho de pantalla y la densidad del dispositivo.</p>
+            <div class="galeria-grid">
+                <figure>
+                    <picture>
+                        <source media="(min-width: 1920px)" srcset="assets/images/python-entorno-1920w.jpg">
+                        <source media="(min-width: 768px)" srcset="assets/images/python-entorno-768w.jpg">
+                        <img src="assets/images/python-entorno-480w.jpg" alt="Entorno de programación Python con código en pantalla." width="480" height="270" loading="lazy">
+                    </picture>
+                    <figcaption>Entorno de desarrollo Python.</figcaption>
+                </figure>
+            </div>
+            <p><a href="../docs/ficha-procedencia-y-licencias.md">Consultar procedencia y licencias</a></p>
+        </section>
+    </main>
+    <footer><p>&copy; 2026 DevForge. Proyecto integrado LMSGI — Grado Superior DAM.</p></footer>
+</body>
+</html>
