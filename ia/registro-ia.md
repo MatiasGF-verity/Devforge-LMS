@@ -115,3 +115,28 @@
 * **Respuesta de la IA:** Afirmó que sí era recomendable añadir `role="navigation"` en todos los casos.
 * **Fuente contrastada (MDN Web Docs):** La documentación oficial establece que la etiqueta `<nav>` ya tiene asignado por defecto el rol implícito `navigation`. Añadirlo manualmente es redundante según los principios de la W3C.
 * **Conclusión:** La IA tiende a incluir atributos ARIA redundantes que no son necesarios en el código HTML5 moderno.
+
+# Registro de uso de IA
+
+## 1. Conceptos de sincronización verificados
+* **Directorio de trabajo (local):** carpeta en el equipo donde edito los archivos del proyecto.
+* **Área de preparación (*staging*):** zona donde selecciono los cambios con `git add` antes de confirmarlos.
+* **Repositorio local (`.git`):** historial de versiones guardado en mi equipo mediante `git commit`.
+* **Repositorio remoto (`origin` en GitHub):** copia en la nube sincronizada con `git push` y `git pull`.
+
+## 2. Registro de interacciones y comprobaciones
+
+### Interacción 1: Revisión previa y preparación para GitHub Pages
+* **Prompt / consulta:** [Escribe aquí lo que pediste sobre rutas, `index.html` o formulario]
+* **Propuesta / comando sugerido:** [Pega aquí el comando o sugerencia recibida]
+* **Comprobación y decisión propia:** Revisé manualmente que existiera `index.html` en la raíz, que las rutas fueran relativas y que el formulario usara `method="get"` para evitar el error 405 en alojamiento estático.
+
+### Interacción 2: Inicialización, commit y subida a `main`
+* **Prompt / consulta:** [Escribe aquí tu consulta sobre Git o subida al repositorio]
+* **Propuesta / comando sugerido:** `git init`, `git branch -M main`, `git add .`, `git commit -m "..."`, `git remote add origin ...`, `git push -u origin main`
+* **Comprobación y decisión propia:** Comprobé la ruta de trabajo en PowerShell, configuré `user.name` y `user.email`, verifiqué el estado con `git status` antes de confirmar y revisé en GitHub que los archivos subieran a `main`.
+
+### Interacción 3: Actualización y despliegue en GitHub Pages
+* **Prompt / consulta:** [Escribe aquí tu consulta sobre cambios posteriores o guion/pruebas]
+* **Propuesta / comando sugerido:** [Pega aquí el comando o sugerencia recibida]
+* **Comprobación y decisión propia:** [Anota qué probaste en el navegador, qué corregiste o qué descartaste por no encajar con tu proyecto]
