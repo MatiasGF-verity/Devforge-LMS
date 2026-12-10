@@ -122,6 +122,7 @@ He cambiado lo necesario para que esté todo en el github.
 - Borrador de tokens: `src/css/styles_v1.css`.
 - Demostración navegable de tokens y estados: `src/sistema-visual.html` (enlace también desde Inicio).
 - Matriz de componentes, casos de prueba e instrucciones de validación: `docs/practicas-5.md`.
+- Identidad visual: tema bosque verde oscuro y fuente principal Luckiest Guy (Google Fonts), con fuentes alternativas locales.
 - Uso de IA documentado en `ia/registro-ia.md`.
 
 ## Autor

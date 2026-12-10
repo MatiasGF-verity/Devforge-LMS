@@ -10,7 +10,7 @@
 | **Las 10 páginas** | `index.html`, `catalogo.html`, `tutoriales.html`, `detalle-python.html`, `detalle-java.html`, `detalle-cpp.html`, `recursos.html`, `comunidad.html`, `contacto.html`, `aviso-legal.html`. |
 | **Funcionalidades imprescindibles** | Menú de navegación accesible, tabla de lenguajes con marcado semántico, ficha detallada, formulario de contacto con validación en JavaScript y metadatos completos. |
 | **Datos JSON / XML / RSS** | Catálogo de lenguajes y recursos cargados mediante JSON; consultas técnicas estructuradas en XML; canal RSS para la publicación de actualizaciones y novedades. |
-| **Paleta y tipografías** | Fondo (`#0f172a`), Texto (`#334155`), Enlace/Acento (`#38bdf8`), Blanco (`#ffffff`). Tipografía principal: *Inter* (sans-serif). |
+| **Paleta y tipografías** | Fondo bosque (`#071f17`), superficies (`#0c2b21`), acento verde (`#4ade80`), texto claro (`#ecfdf5`). Tipografía principal: *Luckiest Guy*; código: *Fira Code*. |
 | **Estructura de carpetas** | `docs/` (memoria y documentación), `src/` (ficheros HTML, CSS, JS, datos JSON/XML e imágenes). |
 
 # Bloque A
@@ -149,7 +149,7 @@ Para la concepción visual de las páginas principales se han planteado esquemas
 
 * **Contenido textual:** Redacción propia basada en la experiencia académica y documentación pública oficial de Python (*python.org*), Java (*docs.oracle.com*) y C++ (*cppreference.com*).
 * **Ejemplos de código:** Elaboración propia y libre de derechos para uso educativo bajo licencia MIT.
-* **Recursos gráficos e iconos:** Iconos en formato SVG vectorial procedentes de repositorios de código abierto (*Lucide Icons* / *FontAwesome*) y tipografías gratuitas de *Google Fonts* (Inter para cuerpo de texto y Fira Code para bloques de código).
+* **Recursos gráficos e iconos:** Iconos en formato SVG vectorial procedentes de repositorios de código abierto (*Lucide Icons* / *FontAwesome*) y tipografías gratuitas de *Google Fonts* (Luckiest Guy para el texto del sitio y Fira Code para bloques de código).
 
 ### 5. Frecuencia de actualización
 
@@ -159,36 +159,37 @@ El contenido del sitio web se actualizará con una frecuencia **quincenal / mens
 
 ### 1. Paleta de colores
 
-La selección cromática de DevForge está pensada para ofrecer una estética moderna, centrada en el desarrollo de software y orientada a reducir la fatiga visual durante sesiones prolongadas de lectura de código.
+La selección cromática de DevForge usa tonos de bosque oscuro con verdes luminosos para los elementos interactivos. Los fondos oscuros mantienen la identidad de la plataforma, mientras que los textos claros y los acentos verdes destacan la jerarquía.
 
-* **Color primario (Azul marca / Técnico):** `#2563EB` (Royal Blue)
-  * *Uso:* Botones principales, enlaces activos, elementos destacados de la interfaz y logotipos.
+* **Color primario (Verde luminoso):** `#4ADE80`
+  * *Uso:* Enlaces, títulos destacados, botones y muestras de color.
 
-* **Color secundario (Acento / Código):** `#06B6D4` (Cyan)
-  * *Uso:* Subrayados de énfasis, detalles de sintaxis, bordes interactivos y llamadas a la acción secundarias.
+* **Color de interacción (Verde):** `#22C55E`
+  * *Uso:* Estado hover de botones y enlaces.
 
 * **Fondos:**
-  * *Modo Claro (Principal):* `#F8FAFC` (Blanco / Gris neutro frío para evitar deslumbramientos).
-  * *Modo Oscuro / Bloques de código:* `#0F172A` (Azul oscuro profundo para el visor de sintaxis).
+  * *Fondo principal:* `#071F17`.
+  * *Tarjetas:* `#0C2B21`.
+  * *Cabecera, pie y bloques de código:* `#03140F`.
 
 * **Texto y neutros:**
-  * *Texto principal:* `#0F172A` (Gris oscuro casi negro para garantizar el máximo contraste).
-  * *Texto secundario:* `#475569` (Gris medio para subtítulos o fechas).
-  * *Fondo de tarjetas:* `#FFFFFF` (Blanco puro sobre fondo gris neutro).
+  * *Texto principal:* `#ECFDF5`.
+  * *Texto secundario:* `#CBD5E1`.
+  * *Bordes:* `#2F5D47`.
 
 * **Garantía de accesibilidad y contraste:**
-  * Todas las combinaciones de texto sobre fondo cumplen con la relación de contraste mínima de 4.5:1 exigida por el estándar **WCAG 2.1 AA** (alcanzando 7:1 / **AAA** en la combinación de texto principal e hipervínculos).
+  * Las combinaciones principales de texto, enlaces, botones y etiquetas se midieron y superan la relación mínima de contraste de 4.5:1 del estándar **WCAG AA**.
 
 ### 2. Tipografía
 
-Se han seleccionado dos familias tipográficas de uso libre a través de *Google Fonts*, diferenciando con claridad el texto de lectura del código fuente:
+Se han seleccionado dos familias tipográficas de uso libre a través de *Google Fonts*, diferenciando el texto general del código fuente:
 
-* **Tipografía principal (Cuerpo de texto y títulos):** `Inter`, sans-serif.
-  * *Justificación:* Diseñada específicamente para pantallas de alta densidad. Presenta una excelente legibilidad a tamaños pequeños y una estructura geométrica clara en títulos.
+* **Tipografía principal (Cuerpo de texto y títulos):** `Luckiest Guy`, cursive.
+  * *Justificación:* Aporta una identidad gráfica lúdica y reconocible al sitio. Se carga desde Google Fonts; se mantiene una fuente alternativa de sistema si no hay conexión.
   * *Jerarquía de tamaños y pesos:*
-    * `h1`: 2.25rem (36px), Bold (700)
-    * `h2`: 1.75rem (28px), SemiBold (600)
-    * `h3`: 1.25rem (20px), SemiBold (600)
+    * `h1`: 2rem (32px)
+    * `h2`: 1.5rem (24px)
+    * `h3`: 1.2rem (19.2px)
     * `body`: 1rem (16px), Regular (400), con un `line-height` de 1.6 para facilitar la lectura.
 
 * **Tipografía secundaria (Bloques de código y sintaxis):** `Fira Code`, monospace.

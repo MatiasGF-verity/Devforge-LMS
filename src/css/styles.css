@@ -1,19 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+
 /* ==========================================================================
    DevForge — Sistema de Estilos Globales (DAM - LMSGI)
    ========================================================================== */
 
 :root {
-    --bg-main: #f8fafc;
-    --bg-card: #ffffff;
-    --bg-dark: #0f172a;
-    --primary: #2563eb;
-    --primary-hover: #1d4ed8;
-    --accent: #06b6d4;
-    --text-dark: #0f172a;
-    --text-muted: #475569;
-    --border: #e2e8f0;
-    --focus-ring: #38bdf8;
-    --font-main: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    --bg-main: #071f17;
+    --bg-card: #0c2b21;
+    --bg-dark: #03140f;
+    --primary: #4ade80;
+    --primary-hover: #22c55e;
+    --accent: #34d399;
+    --text-dark: #ecfdf5;
+    --text-muted: #cbd5e1;
+    --border: #2f5d47;
+    --focus-ring: #4ade80;
+    --font-main: 'Luckiest Guy', Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     --font-code: 'Fira Code', Consolas, Monaco, 'Courier New', monospace;
     --space-xs: 0.25rem;
     --space-sm: 0.5rem;
@@ -40,11 +42,15 @@
     --line-height-body: 1.6;
     --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.05);
     --shadow-header: 0 2px 4px rgba(0, 0, 0, 0.1);
-    --color-disabled-bg: #475569;
-    --color-badge-success-bg: #dcfce7;
-    --color-badge-success-text: #166534;
-    --color-badge-info-bg: #e0f2fe;
-    --color-badge-info-text: #075985;
+    --button-text: #052e16;
+    --button-secondary-bg: #14532d;
+    --color-disabled-bg: #334b3f;
+    --color-badge-success-bg: #14532d;
+    --color-badge-success-text: #dcfce7;
+    --color-badge-info-bg: #064e3b;
+    --color-badge-info-text: #d1fae5;
+    --table-header-bg: #123c2d;
+    --table-alt-bg: #0b261d;
 }
 
 /* Reset y Accesibilidad Base */
@@ -71,7 +77,7 @@ body {
     top: -40px;
     left: 10px;
     background: var(--primary);
-    color: #ffffff;
+    color: var(--button-text);
     padding: var(--space-sm) var(--space-md);
     z-index: 100;
     text-decoration: none;
@@ -82,7 +88,7 @@ body {
 
 .skip-link:focus {
     top: 10px;
-    outline: 3px solid var(--focus-ring);
+    outline: 3px solid var(--primary);
 }
 
 a:focus-visible, button:focus-visible {
@@ -93,7 +99,7 @@ a:focus-visible, button:focus-visible {
 /* Cabecera y Navegación Principal */
 header {
     background-color: var(--bg-dark);
-    color: #ffffff;
+    color: var(--text-dark);
     padding: var(--space-md) var(--space-xl);
     display: flex;
     justify-content: space-between;
@@ -105,7 +111,7 @@ header {
 .logo {
     font-size: var(--font-size-xl);
     font-weight: 700;
-    color: #ffffff;
+    color: var(--text-dark);
     letter-spacing: -0.5px;
 }
 
@@ -132,11 +138,11 @@ nav a {
 
 nav a:hover {
     color: #ffffff;
-    background-color: rgba(255, 255, 255, 0.1);
+    background-color: var(--table-header-bg);
 }
 
 nav a[aria-current="page"] {
-    color: #ffffff;
+    color: var(--button-text);
     background-color: var(--primary);
     font-weight: 700;
 }
@@ -202,21 +208,22 @@ th, td {
 }
 
 thead th {
-    background-color: #f1f5f9;
+    background-color: var(--table-header-bg);
     color: var(--text-dark);
     font-weight: 600;
 }
 
 tbody tr:nth-child(even) {
-    background-color: #f8fafc;
+    background-color: var(--table-alt-bg);
 }
 
 tbody tr:hover {
-    background-color: #f1f5f9;
+    background-color: var(--table-header-bg);
 }
 
 tfoot td {
-    background-color: #e2e8f0;
+    background-color: var(--table-header-bg);
+    color: var(--text-dark);
     font-size: 0.9rem;
     font-style: italic;
 }
@@ -250,13 +257,13 @@ figcaption {
     padding: var(--space-sm) var(--space-inline-sm);
     font-size: var(--font-size-caption);
     color: var(--text-muted);
-    background-color: #f1f5f9;
+    background-color: var(--bg-dark);
     border-bottom: 1px solid var(--border);
 }
 
 pre {
     background-color: var(--bg-dark);
-    color: #f8fafc;
+    color: var(--text-dark);
     font-family: var(--font-code);
     padding: var(--space-code);
     overflow-x: auto;
@@ -318,6 +325,8 @@ legend {
     padding: var(--space-control);
     border: 1px solid var(--text-muted);
     border-radius: var(--radius-sm);
+    background-color: var(--bg-dark);
+    color: var(--text-dark);
     font: inherit;
 }
 
@@ -329,10 +338,11 @@ legend {
 .form-field input:user-invalid {
     border: 2px solid #b91c1c;
     background-color: #fef2f2;
+    color: #7f1d1d;
 }
 
 .form-field input:user-valid {
-    border: 2px solid #166534;
+    border: 2px solid var(--primary);
 }
 
 .form-field small {
@@ -347,7 +357,7 @@ legend {
 
 button {
     background-color: var(--primary);
-    color: #ffffff;
+    color: var(--button-text);
     border: 0;
     border-radius: 4px;
     cursor: pointer;
@@ -357,7 +367,13 @@ button {
 }
 
 button[type="reset"] {
-    background-color: var(--text-muted);
+    background-color: var(--color-disabled-bg);
+    color: #ffffff;
+}
+
+button[type="reset"]:hover {
+    background-color: var(--button-secondary-bg);
+    color: #ffffff;
 }
 
 button:hover {
@@ -374,7 +390,7 @@ button:hover {
     border: 2px solid transparent;
     border-radius: var(--radius-md);
     background-color: var(--primary);
-    color: #ffffff;
+    color: var(--button-text);
     font: inherit;
     font-weight: 700;
     text-align: center;
@@ -386,7 +402,7 @@ button:hover {
 .btn:hover,
 .btn[data-state="hover"]:hover {
     background-color: var(--primary-hover);
-    color: #ffffff;
+    color: var(--button-text);
 }
 
 .btn[data-state="active"],
@@ -397,17 +413,19 @@ button:hover {
 }
 
 .btn[data-variant="secondary"] {
-    background-color: var(--text-muted);
+    background-color: var(--button-secondary-bg);
+    color: #ffffff;
 }
 
 .btn[data-variant="secondary"]:hover {
     background-color: var(--bg-dark);
+    color: #ffffff;
 }
 
 .btn:disabled,
 .btn[data-state="disabled"] {
     background-color: var(--color-disabled-bg);
-    color: #ffffff;
+    color: var(--text-dark);
     cursor: not-allowed;
     box-shadow: none;
     opacity: 1;

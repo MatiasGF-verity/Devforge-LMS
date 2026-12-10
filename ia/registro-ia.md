@@ -149,3 +149,10 @@
 * **Aportación de la IA:** Propuso categorías de tokens, estilos de estados con `data-state` y una página de demostración.
 * **Comprobación:** Se revisaron las referencias a variables CSS, las asociaciones entre estados HTML/CSS, la navegación por teclado y la validación del HTML.
 * **Decisiones finales:** Se conservaron los colores y estilo existentes de DevForge; se utilizó el atributo nativo `disabled` en vez de simular la desactivación solo con CSS; se respetó `prefers-reduced-motion`.
+
+### Actualización de identidad visual
+
+* **Fecha:** 10/12/2026.
+* **Consulta:** Cambiar el sitio a una paleta de verde oscuro y usar Luckiest Guy como fuente principal.
+* **Cambios aplicados:** Se actualizaron los tokens globales, superficies de tablas y formularios, el tema de muestra y la memoria del proyecto.
+* **Comprobación:** Se comprobó la carga de Luckiest Guy, la lectura en la página, el foco por teclado y el contraste de textos, botones y etiquetas.
