@@ -140,3 +140,12 @@
 * **Prompt / consulta:** [Escribe aquí tu consulta sobre cambios posteriores o guion/pruebas]
 * **Propuesta / comando sugerido:** [Pega aquí el comando o sugerencia recibida]
 * **Comprobación y decisión propia:** [Anota qué probaste en el navegador, qué corregiste o qué descartaste por no encajar con tu proyecto]
+
+## Registro de apoyo para las prácticas 5.1 y 5.2
+
+* **Fecha:** 10/12/2026.
+* **Herramienta:** GitHub Copilot en VS Code.
+* **Consulta:** Implementar tokens reutilizables en el CSS global y una demostración de botones, tarjetas e insignias con estados visuales accesibles siguiendo el guion de las prácticas 5.1 y 5.2.
+* **Aportación de la IA:** Propuso categorías de tokens, estilos de estados con `data-state` y una página de demostración.
+* **Comprobación:** Se revisaron las referencias a variables CSS, las asociaciones entre estados HTML/CSS, la navegación por teclado y la validación del HTML.
+* **Decisiones finales:** Se conservaron los colores y estilo existentes de DevForge; se utilizó el atributo nativo `disabled` en vez de simular la desactivación solo con CSS; se respetó `prefers-reduced-motion`.

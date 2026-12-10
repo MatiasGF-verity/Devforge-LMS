@@ -1,0 +1,24 @@
+/* Borrador inicial de tokens para la práctica 5.1. */
+:root {
+    --color-primary: #2563eb;
+    --color-background: #f8fafc;
+    --color-text: #0f172a;
+    --spacing-small: 0.5rem;
+    --spacing-medium: 1rem;
+    --spacing-large: 2rem;
+    --font-body: system-ui, sans-serif;
+    --border-radius: 6px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema visual y componentes — DevForge</title>
+    <meta name="description" content="Demostración de tokens de diseño y estados visuales accesibles en DevForge.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+    <header>
+        <div class="logo">DevForge</div>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="tutoriales.html">Tutoriales</a></li>
+                <li><a href="detalle-python.html">Curso Python</a></li>
+                <li><a href="formulario.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main-content">
+        <section>
+            <h1>Sistema visual de DevForge</h1>
+            <p>Esta página demuestra los tokens compartidos y los estados de botones, tarjetas e insignias. Usa la tecla Tab para revisar el foco y DevTools para inspeccionar o cambiar los atributos <code>data-state</code>.</p>
+        </section>
+
+        <section aria-labelledby="tokens-title">
+            <h2 id="tokens-title">Tokens de diseño (práctica 5.1)</h2>
+            <p>Los valores están centralizados en <code>:root</code> en <code>css/styles.css</code>. Se reutilizan en la navegación, tarjetas, formulario, tabla, botones y espaciado.</p>
+            <div class="showcase-grid">
+                <article class="showcase-card">
+                    <h3>Color primario</h3>
+                    <div class="token-swatch" data-token="primary" aria-hidden="true"></div>
+                    <p><code>--primary: #2563eb</code></p>
+                </article>
+                <article class="showcase-card">
+                    <h3>Superficie</h3>
+                    <div class="token-swatch" data-token="surface" aria-hidden="true"></div>
+                    <p><code>--bg-card: #ffffff</code></p>
+                </article>
+                <article class="showcase-card">
+                    <h3>Espaciado y forma</h3>
+                    <p><code>--space-md: 1rem</code></p>
+                    <p><code>--radius-lg: 8px</code></p>
+                </article>
+            </div>
+        </section>
+
+        <section aria-labelledby="states-title">
+            <h2 id="states-title">Componentes y estados (práctica 5.2)</h2>
+            <h3>Botones</h3>
+            <div class="form-actions">
+                <button class="btn" type="button" data-state="default">Estado normal</button>
+                <button class="btn" type="button" data-state="hover">Pasa el puntero</button>
+                <button class="btn" type="button" data-state="active">Estado activo</button>
+                <button class="btn" type="button" data-state="disabled" disabled>Deshabilitado</button>
+                <a class="btn" href="catalogo.html" data-variant="secondary">Ver catálogo</a>
+            </div>
+            <h3>Tarjetas</h3>
+            <div class="showcase-grid">
+                <article class="showcase-card" data-state="default">
+                    <h3>Estado normal</h3>
+                    <p>Tarjeta de información base con borde y sombra discretos.</p>
+                    <span class="badge" data-state="success">Disponible</span>
+                </article>
+                <article class="showcase-card" data-state="hover">
+                    <h3>Estado al pasar el puntero</h3>
+                    <p>Al pasar el puntero cambian el borde, la sombra y la posición.</p>
+                    <span class="badge" data-state="info">Recurso</span>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 DevForge. Proyecto integrado LMSGI — Grado Superior DAM.</p>
+    </footer>
+</body>
+</html>
