@@ -82,7 +82,6 @@ body {
     z-index: 100;
     text-decoration: none;
     border-radius: var(--radius-sm);
-    font-weight: bold;
     transition: top 0.2s ease;
 }
 
@@ -196,7 +195,6 @@ table {
 caption {
     caption-side: top;
     text-align: left;
-    font-weight: bold;
     font-size: 1rem;
     margin-bottom: var(--space-caption-bottom);
     color: var(--text-dark);
