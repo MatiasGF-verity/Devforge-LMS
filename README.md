@@ -16,6 +16,10 @@ Plataforma educativa web hecha para guiar a los usuarios principiantes en el apr
 - `src/`: Código fuente de la interfaz web y la terminal.
 - `evidencias/`: Capturas de pantalla, pruebas de validación y registros de trabajo.
 
+## Ver la página
+
+[Abrir la página principal de DevForge](https://matiasgf-verity.github.io/Devforge-LMS/)
+
 ## Historial de Entregas y Actualizaciones
 
 **Entrega 02 (Quincena 2): Mini-sitio HTML navegable**
@@ -82,17 +86,20 @@ En la vista `detalle-python.html` se ha implementado un recurso gráfico adaptat
          alt="Código fuente de Python mostrado en un monitor con fondo oscuro y resaltado de sintaxis." 
          loading="lazy">
 </picture>
+```
 
-# Vídeo con explicación: https://www.youtube.com/watch?v=7PHG0S6hUUs
+### Vídeo
+
+[Vídeo explicativo de la práctica 3.2](https://www.youtube.com/watch?v=7PHG0S6hUUs)
 
 ## PRÁCTICA 4.1: Formulario y validación HTML5
 
-Se ha incorporado un formulario accesible para practicar la validación de datos en el navegador:
+**Entregables completados**
 
-- `src/formulario.html`: formulario semántico con `<fieldset>`, `<legend>`, etiquetas asociadas y mensajes de ayuda.
-- `src/formulario_v1.html`: borrador previo del formulario.
-- `docs/decisiones-formulario.md`: decisiones técnicas y justificadas.
-- `casos_de_prueba.md`: cinco casos de prueba válidos e inválidos y la matriz requisito → atributo HTML5 → caso.
+- [`src/formulario.html`](src/formulario.html): formulario semántico con `<fieldset>`, `<legend>`, etiquetas asociadas y mensajes de ayuda.
+- [`src/formulario_v1.html`](src/formulario_v1.html): borrador previo del formulario.
+- [`docs/decisiones-formulario.md`](docs/decisiones-formulario.md): decisiones técnicas justificadas.
+- [`casos_de_prueba.md`](casos_de_prueba.md): casos de prueba y matriz requisito → atributo HTML5 → caso.
 - `src/css/styles.css`: estilos de campos, botones y foco visible.
 
 ### Reglas implementadas
@@ -105,25 +112,38 @@ Se ha incorporado un formulario accesible para practicar la validación de datos
 | Contraseña segura | `minlength="8"` y `required` |
 | Accesibilidad | `label for`, `aria-describedby`, `fieldset` y `legend` |
 
-La validación de cliente mejora la experiencia de uso, pero el README deja constancia de que el futuro servidor deberá repetir todas las comprobaciones por motivos de seguridad.
+La validación de cliente mejora la experiencia de uso, pero el futuro servidor deberá repetir todas las comprobaciones por motivos de seguridad.
 
-# Vídeo con explicación: https://youtu.be/oABQOsdCOnI
+### Vídeo
 
-## PRACTICA 4.2
+[Vídeo explicativo de la práctica 4.1](https://youtu.be/oABQOsdCOnI)
 
-He cambiado lo necesario para que esté todo en el github.
-* [Registro de uso de IA](ia/registro-ia.md)
+## PRÁCTICA 4.2
 
-# https://matiasgf-verity.github.io/Devforge-LMS/
+**Entregables completados**
 
-## PRÁCTICAS 5.1 y 5.2: Tokens, componentes y estados
+- Cambios realizados para preparar la publicación del proyecto en GitHub Pages.
+- [Registro de uso de IA](ia/registro-ia.md).
 
-- Hoja de estilos con tokens en `:root`: `src/css/styles.css`.
-- Borrador de tokens: `src/css/styles_v1.css`.
-- Demostración navegable de tokens y estados: `src/sistema-visual.html` (enlace también desde Inicio).
-- Matriz de componentes, casos de prueba e instrucciones de validación: `docs/practicas-5.md`.
-- Identidad visual: tema bosque verde oscuro y fuente principal Antic Didone (Google Fonts), con fuentes alternativas locales.
-- Uso de IA documentado en `ia/registro-ia.md`.
+### Sitio publicado
+
+[Abrir DevForge en GitHub Pages](https://matiasgf-verity.github.io/Devforge-LMS/)
+
+## PRÁCTICA 5.1: Tokens de diseño y CSS externo
+
+**Entregables completados**
+
+- Hoja de estilos con tokens en `:root`: [`src/css/styles.css`](src/css/styles.css).
+- Borrador de tokens: [`src/css/styles_v1.css`](src/css/styles_v1.css).
+- Identidad visual: tema bosque verde oscuro y fuente principal Antic Didone (Google Fonts), con fuentes serif alternativas.
+
+## PRÁCTICA 5.2: Componentes y estados visuales
+
+**Entregables completados**
+
+- Demostración navegable de componentes y estados: [`src/sistema-visual.html`](src/sistema-visual.html), enlazada también desde Inicio.
+- Matriz de componentes, casos de prueba y evidencias: [`docs/practicas-5.md`](docs/practicas-5.md).
+- Uso de IA documentado en [`ia/registro-ia.md`](ia/registro-ia.md).
 
 ## Autor
 Matías Girbés Feliu
