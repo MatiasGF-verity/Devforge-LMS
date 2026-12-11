@@ -10,7 +10,7 @@
 | **Las 10 páginas** | `index.html`, `catalogo.html`, `tutoriales.html`, `detalle-python.html`, `detalle-java.html`, `detalle-cpp.html`, `recursos.html`, `comunidad.html`, `contacto.html`, `aviso-legal.html`. |
 | **Funcionalidades imprescindibles** | Menú de navegación accesible, tabla de lenguajes con marcado semántico, ficha detallada, formulario de contacto con validación en JavaScript y metadatos completos. |
 | **Datos JSON / XML / RSS** | Catálogo de lenguajes y recursos cargados mediante JSON; consultas técnicas estructuradas en XML; canal RSS para la publicación de actualizaciones y novedades. |
-| **Paleta y tipografías** | Fondo bosque (`#071f17`), superficies (`#0c2b21`), acento verde (`#4ade80`), texto claro (`#ecfdf5`). Tipografía principal: *Luckiest Guy*; código: *Fira Code*. |
+| **Paleta y tipografías** | Fondo bosque (`#071f17`), superficies (`#0c2b21`), acento verde (`#4ade80`), texto claro (`#ecfdf5`). Tipografía principal: *Antic Didone*; código: *Fira Code*. |
 | **Estructura de carpetas** | `docs/` (memoria y documentación), `src/` (ficheros HTML, CSS, JS, datos JSON/XML e imágenes). |
 
 # Bloque A
@@ -149,7 +149,7 @@ Para la concepción visual de las páginas principales se han planteado esquemas
 
 * **Contenido textual:** Redacción propia basada en la experiencia académica y documentación pública oficial de Python (*python.org*), Java (*docs.oracle.com*) y C++ (*cppreference.com*).
 * **Ejemplos de código:** Elaboración propia y libre de derechos para uso educativo bajo licencia MIT.
-* **Recursos gráficos e iconos:** Iconos en formato SVG vectorial procedentes de repositorios de código abierto (*Lucide Icons* / *FontAwesome*) y tipografías gratuitas de *Google Fonts* (Luckiest Guy para el texto del sitio y Fira Code para bloques de código).
+* **Recursos gráficos e iconos:** Iconos en formato SVG vectorial procedentes de repositorios de código abierto (*Lucide Icons* / *FontAwesome*) y tipografías gratuitas de *Google Fonts* (Antic Didone para el texto del sitio y Fira Code para bloques de código).
 
 ### 5. Frecuencia de actualización
 
@@ -184,8 +184,8 @@ La selección cromática de DevForge usa tonos de bosque oscuro con verdes lumin
 
 Se han seleccionado dos familias tipográficas de uso libre a través de *Google Fonts*, diferenciando el texto general del código fuente:
 
-* **Tipografía principal (Cuerpo de texto y títulos):** `Luckiest Guy`, cursive.
-  * *Justificación:* Aporta una identidad gráfica lúdica y reconocible al sitio. Se carga desde Google Fonts; se mantiene una fuente alternativa de sistema si no hay conexión.
+* **Tipografía principal (Cuerpo de texto y títulos):** `Antic Didone`, serif.
+  * *Justificación:* Aporta una identidad editorial y elegante al sitio. Se carga desde Google Fonts; se mantiene una fuente serif alternativa si no hay conexión.
   * *Jerarquía de tamaños y pesos:*
     * `h1`: 2rem (32px)
     * `h2`: 1.5rem (24px)

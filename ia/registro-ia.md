@@ -155,4 +155,11 @@
 * **Fecha:** 10/12/2026.
 * **Consulta:** Cambiar el sitio a una paleta de verde oscuro y usar Luckiest Guy como fuente principal.
 * **Cambios aplicados:** Se actualizaron los tokens globales, superficies de tablas y formularios, el tema de muestra y la memoria del proyecto.
-* **Comprobación:** Se comprobó la carga de Luckiest Guy, la lectura en la página, el foco por teclado y el contraste de textos, botones y etiquetas.
+* **Comprobación:** Se comprobó la carga de Antic Didone, la lectura en la página, el foco por teclado y el contraste de textos, botones y etiquetas.
+
+### Cambio de tipografía principal
+
+* **Fecha:** 11/12/2026.
+* **Solicitud:** Sustituir Luckiest Guy por Antic Didone.
+* **Cambios aplicados:** Se reemplazó la importación de Google Fonts y el token `--font-main`; se actualizaron README, memoria y documentación de las prácticas 5.
+* **Comprobación:** En navegador, `document.fonts.check('16px "Antic Didone"')` devolvió `true`; se guardó una captura del tema actualizado.

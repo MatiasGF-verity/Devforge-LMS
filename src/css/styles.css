@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Antic+Didone&display=swap');
 
 /* ==========================================================================
    DevForge — Sistema de Estilos Globales (DAM - LMSGI)
@@ -15,7 +15,7 @@
     --text-muted: #cbd5e1;
     --border: #2f5d47;
     --focus-ring: #4ade80;
-    --font-main: 'Luckiest Guy', Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    --font-main: 'Antic Didone', Georgia, 'Times New Roman', serif;
     --font-code: 'Fira Code', Consolas, Monaco, 'Courier New', monospace;
     --space-xs: 0.25rem;
     --space-sm: 0.5rem;

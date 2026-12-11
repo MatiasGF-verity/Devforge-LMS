@@ -14,7 +14,7 @@ Los tokens se definen en `:root` y se reutilizan en la página, la navegación, 
 |---|---|---|
 | Color | `--primary`, `--primary-hover`, `--bg-card`, `--text-dark`, `--border` | Enlaces, navegación, botones, fondos, bordes y texto |
 | Espaciado | `--space-xs`, `--space-sm`, `--space-md`, `--space-lg`, `--space-xl` | Cabecera, contenido, secciones, tablas, formularios y controles |
-| Tipografía | `--font-main` (Luckiest Guy), `--font-code`, `--font-size-sm`, `--font-size-base`, `--font-size-lg`, `--font-size-xl` | Cuerpo, código, etiquetas, títulos y logotipo |
+| Tipografía | `--font-main` (Antic Didone), `--font-code`, `--font-size-sm`, `--font-size-base`, `--font-size-lg`, `--font-size-xl` | Cuerpo, código, etiquetas, títulos y logotipo |
 | Forma y profundidad | `--radius-sm`, `--radius-md`, `--radius-lg`, `--shadow-card`, `--shadow-header` | Campos, botones, tarjetas y cabecera |
 
 El reset global incluye `box-sizing: border-box` para `*`, `*::before` y `*::after`.
@@ -56,7 +56,7 @@ Se prefiere `data-state` para declarar el estado semántico del componente y pod
 
 ### Resultados y evidencias verificadas
 
-- Captura del tema verde oscuro y la tipografía Luckiest Guy: [`evidencias/tema-verde-luckiest-guy.png`](../evidencias/tema-verde-luckiest-guy.png).
+- Captura del tema verde oscuro y la tipografía Antic Didone: [`evidencias/tema-verde-antic-didone.png`](../evidencias/tema-verde-antic-didone.png).
 - W3C Nu Html Checker: `sistema-visual.html` validado sin errores ni avisos. Captura: [`evidencias/practica-5-w3c.png`](../evidencias/practica-5-w3c.png).
 - Cambio dinámico de `--primary`: se reflejó a la vez en el título, el botón y la muestra de color. Captura: [`evidencias/practica-5-token-change.png`](../evidencias/practica-5-token-change.png).
 - Estados: `hover` produjo fondo `rgb(34, 197, 94)`; el botón deshabilitado mantiene su estilo verde grisáceo y su atributo nativo `disabled`. Captura: [`evidencias/practica-5-estados.png`](../evidencias/practica-5-estados.png).
@@ -64,4 +64,4 @@ Se prefiere `data-state` para declarar el estado semántico del componente y pod
 - Movimiento reducido: al emular la preferencia del sistema, la duración de transición de botones pasa a `0s`.
 - Vista móvil: a 390 px de ancho el documento no presenta desbordamiento horizontal.
 - Contraste medido: texto del cuerpo `14.41:1`; texto de enlace `8.71:1`; texto de botón primario `8.55:1`; texto de botón hover `6.54:1`; botón deshabilitado `8.98:1`; insignias success e info `8.30:1` y `8.57:1`, respectivamente.
-- La fuente Luckiest Guy se carga desde Google Fonts; el CSS conserva fuentes alternativas para cuando no haya conexión.
+- La fuente Antic Didone se carga desde Google Fonts; el CSS conserva fuentes serif alternativas para cuando no haya conexión.
