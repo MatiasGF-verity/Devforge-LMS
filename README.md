@@ -18,7 +18,7 @@ Plataforma educativa web hecha para guiar a los usuarios principiantes en el apr
 
 ## Ver la página
 
-[Abrir la página principal de DevForge](https://matiasgf-verity.github.io/Devforge-LMS/)
+[Abrir la página principal de DevForge](https://matiasgf-verity.github.io/Devforge-LMS/src/index.html)
 
 ## Historial de Entregas y Actualizaciones
 
