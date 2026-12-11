@@ -3,8 +3,8 @@
 | Campo | Respuesta |
 | :--- | :--- |
 | **Nombre y eslogan** | DevForge — «Construye tu futuro programando desde cero con recursos prácticos.» |
-| **Descripción en una frase** | DevForge es un centro de recursos educativos en línea que ofrece tutoriales prácticos y guías de lenguajes de programación para estudiantes y desarrolladores principiantes. |
-| **Público objetivo** | Estudiantes de ciclos formativos de informática (ASIX/DAM) y principiantes autodidactas de 16 a 35 años que buscan aprender desarrollo web y de software desde cero. |
+| **Descripción en una frase** | DevForge es un centro de recursos educativos en línea que ofrece tutoriales prácticos y guías de programación para cualquier persona que quiera aprender, especialmente principiantes. |
+| **Público objetivo** | Personas de cualquier edad, estudios y experiencia previa que quieran aprender desarrollo web y lenguajes de programación desde cero. |
 | **Objetivo principal** | Enseñar los fundamentos de la programación y el desarrollo de software de manera accesible, estructurada y orientada a la práctica. |
 | **Menú principal** | Inicio, Catálogo, Tutoriales, Recursos, Comunidad, Contacto. |
 | **Las 10 páginas** | `index.html`, `catalogo.html`, `tutoriales.html`, `detalle-python.html`, `detalle-java.html`, `detalle-cpp.html`, `recursos.html`, `comunidad.html`, `contacto.html`, `aviso-legal.html`. |
@@ -20,7 +20,7 @@
 * **Eslogan:** Construye tu futuro programando desde cero con recursos prácticos.
 
 ### 2. Descripción general
-DevForge es un sitio web educativo enfocado en ofrecer guías, tutoriales y recursos prácticos sobre lenguajes de programación como Python, Java y C++. Está diseñado para estudiantes y desarrolladores principiantes que buscan iniciarse en el desarrollo de software de forma estructurada y guiada. Reúne ejemplos de código, documentación clara y herramientas de consulta rápida para facilitar el aprendizaje técnico paso a paso.
+DevForge es un sitio web educativo enfocado en ofrecer guías, tutoriales y recursos prácticos sobre lenguajes de programación como Python, Java y C++. Está diseñado para cualquier persona interesada en aprender, especialmente quienes se inician en el desarrollo de software, sin importar su edad, estudios o experiencia previa. Reúne ejemplos de código, documentación clara y herramientas de consulta rápida para facilitar el aprendizaje técnico paso a paso.
 
 ### 3. Problema o necesidad que resuelve
 DevForge resuelve la dispersión de información y la falta de recursos en español claros, bien estructurados y directos para quienes se inician en la programación. El sitio merece existir porque centraliza en un único entorno accesible material teórico y práctico especialmente adaptado a perfiles formativos de informática, evitando explicaciones confusas o la presencia de publicidad masiva que dificulte el estudio.
@@ -37,7 +37,7 @@ DevForge resuelve la dispersión de información y la falta de recursos en espa�
 
 ### 6. Diferenciación frente a competidores
 * **Sitios web similares existentes:** W3Schools y Tutoriales Programación Ya.
-* **Mejoras aportadas por DevForge:** Presenta una interfaz más limpia y directa, adaptada específicamente al itinerario de formación de ciclos informáticos (como ASIX/DAM), libre de distracciones y con un enfoque enfocado totalmente en el uso directo de ejemplos prácticos.
+* **Mejoras aportadas por DevForge:** Presenta una interfaz limpia y directa, libre de distracciones y centrada en ejemplos prácticos para aprender programación, sin estar vinculada a un ciclo formativo o nivel académico concreto.
 
 ### 7. Responsable del sitio
 El sitio está desarrollado y mantenido por **Matías Girbes Feliu**, quien se presenta ante el visitante como estudiante y desarrollador del proyecto, aportando transparencia respecto a la autoría y gestión de los contenidos.
@@ -51,10 +51,10 @@ El tono es **cercano pero técnico**. Esta elección se debe a que el público o
 
 * **Nombre:** Álex Martínez
 * **Edad:** 19 años
-* **Profesión / Estado:** Estudiante de primer año de un Ciclo Formativo de Grado Superior de Informática (DAM/ASIX).
+* **Profesión / Estado:** Persona principiante que aprende programación de forma autodidacta.
 * **Conocimientos previos:** Conocimientos informáticos básicos a nivel de usuario, pero principiante en programación. Conoce conceptos muy generales pero se atasca frecuentemente con la sintaxis y la lógica.
 * **Dispositivo habitual:** Laptop/Ordenador de sobremesa principalmente mientras estudia, aunque también consulta la web desde el móvil en el transporte público.
-* **Motivo de visita:** Buscar explicaciones sencillas y ejemplos prácticos para entender los conceptos de clase y resolver dudas en la entrega de sus prácticas académicas.
+* **Motivo de visita:** Buscar explicaciones sencillas y ejemplos prácticos para aprender los fundamentos de programación y resolver dudas a su propio ritmo.
 
 ### 2. Segundo perfil de usuario
 

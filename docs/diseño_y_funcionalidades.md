@@ -2,7 +2,7 @@
 
 **Proyecto:** DevForge — Portal de Aprendizaje de Programación  
 **Asignatura:** Lenguajes de Marcas y Sistemas de Gestión de Información (LMSGI)  
-**Estudiante:** Matías Girbes Feliu (1.º Grado Superior DAM)  
+**Estudiante:** Matías Girbes Feliu
 **Fecha:** 24/10/2026  
 
 ---
@@ -52,7 +52,7 @@ El menú está dispuesto en la cabecera del sitio (`<header>`) y se repite de fo
 |                                                                         |
 |  HERO BANNER:                                                           |
 |  # Construye tu futuro programando desde cero                           |
-|  Guías didácticas y código accesible para estudiantes de DAM.           |
+|  Guías didácticas y código accesible para quienes empiezan a programar.  |
 |                                                                         |
 +-------------------------------------------------------------------------+
 |                                                                         |
@@ -72,7 +72,7 @@ El menú está dispuesto en la cabecera del sitio (`<header>`) y se repite de fo
 |  +---------------------------+ +-------------------------------------+  |
 |                                                                         |
 +-------------------------------------------------------------------------+
-| (c) 2026 DevForge — Desarrollado por Matías Girbes Feliu (DAM)           |  <- Footer
+| (c) 2026 DevForge — Desarrollado por Matías Girbes Feliu                 |  <- Footer
 +-------------------------------------------------------------------------+
 ```
 

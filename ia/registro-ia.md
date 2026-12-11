@@ -1,7 +1,7 @@
 # Registro de Uso de Inteligencia Artificial (IA-1 a IA-10)
 
 **Estudiante:** Matías Girbes Feliu  
-**Ciclo:** Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)  
+**Formación:** Grado Superior
 **Módulo:** Lenguajes de Marcas y Sistemas de Gestión de Información  
 **Proyecto:** DevForge  
 
@@ -27,7 +27,7 @@
 ## Actividades Detalladas
 
 ### Actividad IA-1. Configuración y primera conversación (Gemini)
-* **Prompt enviado:** *«Actúa como profesor de Lenguajes de Marcas para un estudiante principiante de DAM. Explícame en 10 líneas qué es HTML semántico y por qué es mejor usar `<nav>`, `<main>` y `<footer>` que usar solo `<div>`. Termina con 3 preguntas de comprensión para que yo las responda.»*
+* **Prompt enviado:** *«Actúa como profesor de Lenguajes de Marcas para una persona principiante en programación. Explícame en 10 líneas qué es HTML semántico y por qué es mejor usar `<nav>`, `<main>` y `<footer>` que usar solo `<div>`. Termina con 3 preguntas de comprensión para que yo las responda.»*
 * **Preguntas recibidas:**
   1. ¿Qué problema causa a un lector de pantalla un sitio web construido únicamente con etiquetas `<div>`?
   2. ¿Qué ventaja tiene el uso de HTML semántico para el posicionamiento en motores de búsqueda (SEO)?
@@ -65,7 +65,7 @@
 ---
 
 ### Actividad IA-4. Instalar y conocer GitHub Copilot en VS Code
-* **Prompt enviado:** *«Soy principiante de DAM. Explícame línea a línea este código HTML y dime qué hace cada etiqueta: [index.html]. Señala si hay algo que no siga buenas prácticas.»*
+* **Prompt enviado:** *«Soy principiante en programación. Explícame línea a línea este código HTML y dime qué hace cada etiqueta: [index.html]. Señala si hay algo que no siga buenas prácticas.»*
 * **Mini glosario de 5 términos aprendidos:**
   1. **`viewport`:** Metaetiqueta que ajusta el área visible de la página al ancho de pantalla del dispositivo.
   2. **`lang="es"`:** Atributo que declara el idioma principal del documento para los sintetizadores de voz.

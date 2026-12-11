@@ -2,7 +2,7 @@
 
 **Proyecto:** DevForge  
 **Asignatura:** Lenguajes de Marcas (LMSGI) — 1.ª Evaluación  
-**Estudiante:** Matías Girbes Feliu (Grado Superior DAM)  
+**Estudiante:** Matías Girbes Feliu
 **Fecha:** 24/10/2026  
 
 ---
